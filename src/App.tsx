@@ -1,8 +1,12 @@
-import "./App.css";
-import { Button } from "./components/ui/button";
+import Dashboard from "@/pages/Dashboard";
+import { Layout } from "@/components/layout/Layout";
 
 function App() {
-  return <Button>Click me</Button>;
+  return (
+    <Layout>
+      <Dashboard />
+    </Layout>
+  );
 }
 
 export default App;
